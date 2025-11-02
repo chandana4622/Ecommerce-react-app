@@ -1,0 +1,85 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Modern Office Headphones",
+      "description": "Comfortable over-ear headphones perfect for work calls and music.",
+      "price": 89.99,
+      "category": "Electronics",
+      "image": "https://picsum.photos/id/180/600/400"
+    },
+    {
+      "id": "2",
+      "title": "Classic Analog Watch",
+      "description": "Elegant wristwatch with leather strap and precise quartz movement.",
+      "price": 129.99,
+      "category": "Accessories",
+      "image": "https://picsum.photos/id/1/600/400"
+    },
+    {
+      "id": "3",
+      "title": "Running Sneakers",
+      "description": "Breathable and lightweight sneakers designed for daily running.",
+      "price": 59.99,
+      "category": "Footwear",
+      "image": "https://picsum.photos/id/21/600/400"
+    },
+    {
+      "id": "4",
+      "title": "Leather Shoulder Bag",
+      "description": "Premium brown leather handbag for everyday use.",
+      "price": 85.5,
+      "category": "Fashion",
+      "image": "https://picsum.photos/id/1080/600/400"
+    },
+    {
+      "id": "5",
+      "title": "Portable Bluetooth Speaker",
+      "description": "Compact speaker delivering deep bass and crystal-clear sound.",
+      "price": 45.99,
+      "category": "Electronics",
+      "image": "https://picsum.photos/id/237/600/400"
+    },
+    {
+      "id": "6",
+      "title": "Professional Gaming Mouse",
+      "description": "RGB mouse with high DPI sensor for precision gaming.",
+      "price": 34.99,
+      "category": "Electronics",
+      "image": "https://picsum.photos/id/250/600/400"
+    },
+    {
+      "id": "7",
+      "title": "Casual White T-Shirt",
+      "description": "Soft cotton t-shirt perfect for summer days.",
+      "price": 19.99,
+      "category": "Fashion",
+      "image": "https://picsum.photos/id/1062/600/400"
+    },
+    {
+      "id": "8",
+      "title": "Stylish Sunglasses",
+      "description": "Polarized sunglasses for men and women with UV protection.",
+      "price": 24.99,
+      "category": "Accessories",
+      "image": "https://picsum.photos/id/1005/600/400"
+    },
+    {
+      "id": "9",
+      "title": "Adventure Travel Backpack",
+      "description": "Durable backpack with multiple pockets and water-resistant material.",
+      "price": 64.99,
+      "category": "Travel",
+      "image": "https://picsum.photos/id/1048/600/400"
+    },
+    {
+      "id": "10",
+      "title": "Mechanical Keyboard",
+      "description": "Backlit mechanical keyboard with tactile switches for fast typing.",
+      "price": 49.99,
+      "category": "Electronics",
+      "image": "https://picsum.photos/id/10/600/400"
+    }
+  ],
+  "cart": []
+}
