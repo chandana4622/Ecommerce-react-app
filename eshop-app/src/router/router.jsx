@@ -4,6 +4,7 @@ import ProductList from "../features/products/ProductList";
 import Cart from "../features/cart/Cart";
 import ViewProdut from "../features/products/ViewProduct";
 import Addproduct from "../features/admin/Addproduct";
+import Editproduct from "../features/admin/Editproduct"; 
 
 export const router = createBrowserRouter([
   {
@@ -18,14 +19,16 @@ export const router = createBrowserRouter([
       path: "cart",
       element: <Cart />
     },
-    {
+    {  
+
       path: "products/:id", 
       element: <ViewProdut/>
     },
     {
       path: "addproduct",
       element: <Addproduct />
-    }
+    },
+     { path: "editproduct/:id", element: <Editproduct /> }
     ]
   }
 ]);

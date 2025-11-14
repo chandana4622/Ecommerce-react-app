@@ -24,36 +24,35 @@ http://localhost:5000/cart
 
 
 => Folder structure
+
 src/
- ├── store.js
- │       → Configures Redux store.
- │
- ├── common/
- │    ├── constants/
- │    │    └── textConstants.js → Holds static labels & messages.
- │    └── util/
- │         ├── api/
- │         │    └── axiosInstance.js → Centralized Axios setup.
- │         └── validator.js →  form validation helpers.
- │
- ├── components/
- │    └── ui/
- │         ├── Navbar.jsx → Top navigation bar.
- │         └── Footer.jsx → Page footer.
- │
- ├── features/
- │    ├── admin/
- │    │    └── AddProduct.jsx → Admin product creation page.
- │    ├── cart/
- │    │    ├── Cart.jsx → Shopping cart page.
- │    │    └── CartSlice.js → Redux cartSlice for cart operations.
- │    └── products/
- │         ├── ProductList.jsx → Displays all products.
- │         ├── ViewProduct.jsx → Single product detail page.
- │         └── productSlice.js → Redux productslice for product page.
- │
- ├── pages/
- │    → (Home, About, etc.)
- │
- └── router/
-      └── Router.jsx →  React Router configuration.
+├── store.js → Configures Redux store.
+│
+├── common/
+│ ├── constants/
+│ │ └── textConstants.js → Holds static labels & messages.
+│ └── util/
+│ ├── api/
+│ │ └── axiosInstance.js → Centralized Axios setup.
+│ └── validator.js → Form validation helpers.
+│
+├── components/
+│ └── ui/
+│ ├── Navbar.jsx → Top navigation bar.
+│ └── Footer.jsx → Page footer.
+│
+├── features/
+│ ├── admin/
+│ │ └── AddProduct.jsx → Admin product creation page.
+│ ├── cart/
+│ │ ├── Cart.jsx → Shopping cart page.
+│ │ └── CartSlice.js → Redux slice for cart operations.
+│ └── products/
+│ ├── ProductList.jsx → Displays all products.
+│ ├── ViewProduct.jsx → Single product detail page.
+│ └── productSlice.js → Redux slice for products.
+│
+├── pages/ → (Home, About, etc.)
+│
+└── router/
+└── Router.jsx → React Router configuration.

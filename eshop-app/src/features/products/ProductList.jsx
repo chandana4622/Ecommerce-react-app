@@ -46,7 +46,9 @@ const filteredProducts = products.filter((prd) =>
   if (error) return <p className="text-danger text-center mt-5">{TEXT.ERROR}</p>;
 
   return (
-   <section className="container my-5">
+    <>
+
+    <section className="container my-5">
   <div className="row g-4">
     {filteredProducts.length > 0 ? (
       filteredProducts.map((prd) => (
@@ -99,7 +101,12 @@ const filteredProducts = products.filter((prd) =>
     )}
   </div>
 </section>
+<footer className="bg-dark text-white text-center py-3 mt-auto" style={{"position":"relative"}}> 
+  <div className="container"> <p className="mb-0"> © {new Date().getFullYear()} Eshop. All rights 
+    reserved. </p> </div> </footer>
 
+    </>
+   
   );
 }
 

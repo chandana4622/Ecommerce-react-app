@@ -78,7 +78,7 @@ const handleHome = () => {
         </div> 
         </nav>
         <Outlet/> 
-        <Footer/>
+        
         </>
      );
 }

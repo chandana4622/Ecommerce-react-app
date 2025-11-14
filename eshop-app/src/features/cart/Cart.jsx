@@ -2,6 +2,7 @@ import { fetchCart, deleteCart, clearCart } from "./CartSlice";
 import { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { TEXT } from "../../common/constants/textConstants";
+import Footer from "../../components/ui/Footer";
 
 function Cart() {
   const dispatch = useDispatch();
@@ -25,7 +26,8 @@ function Cart() {
     if (!items.length) return <p className="text-secondary text-center display-5 mt-5">{TEXT.CART_VIEW}</p>;
   
   return (
-   <div className="container my-5">
+    <>
+    <div className="container my-5">
 
      
       <div className="row justify-content-center">
@@ -94,6 +96,10 @@ function Cart() {
         </div>
       </div>
     </div>
+    <Footer/>
+    </>
+   
+    
   );
 }
 export default Cart;

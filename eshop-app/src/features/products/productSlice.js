@@ -13,7 +13,11 @@ export const addProducts=createAsyncThunk("/products/add", async(newProduct)=>{
 
 const productSlice = createSlice({
     name: "products",
-    initialState:{products:[],loading:false,error:null,searchInput:""},
+    initialState:{
+        products:[],
+        loading:false,
+        error:null,
+        searchInput:""},
     reducers:{
         setsearchInput:(state,action)=>{
             state.searchInput = action.payload;
